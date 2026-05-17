@@ -1,0 +1,16 @@
+ 
+# Ignore datasets 
+*.csv 
+*.xlsx 
+*.json 
+data/ 
+ 
+# Ignore Python/Jupyter environments 
+__pycache__/ 
+.ipynb_checkpoints/ 
+venv/ 
+.env 
+ 
+# Ignore OS junk 
+.DS_Store 
+Thumbs.db 
